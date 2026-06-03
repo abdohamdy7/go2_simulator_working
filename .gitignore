@@ -1,0 +1,15 @@
+# ROS 2 workspace outputs
+build/
+install/
+log/
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
